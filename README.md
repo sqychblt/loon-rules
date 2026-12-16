@@ -9,7 +9,7 @@
 | X | https://raw.githubusercontent.com/sqychblt/loon-rules/main/X.list |
 | YouTube | https://raw.githubusercontent.com/sqychblt/loon-rules/main/YouTube.list |
 | Instagram | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list |
-| Apple 常用服务 | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list |
+| Apple Siri AI | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list |
 
 ## 在 Loon 中使用
 
@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list, polic
 https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list, policy=Apple, tag=AppleServices, enabled=true
 ```
 
-AppleServices.list 覆盖 App Store、Apple Music、Apple TV 和常用 iCloud 域名。它没有收录全部 Apple 系统域名、推送、系统更新、支付或 17.0.0.0/8，因此不能保证所有 Apple 请求都使用所选节点。
+AppleServices.list 依据 Apple 官方网络要求，专门匹配 Siri、搜索和 Apple Intelligence 云端请求的六个域名；不包含 App Store、iCloud、推送、系统更新、支付或 17.0.0.0/8。分流不能改变 Apple 账户地区、设备购买地区、系统版本或功能资格，也不能保证 Siri AI 在中国可用。不要对 Apple 请求启用 HTTPS 解密。
 
 这些链接是规则订阅，不是节点订阅。规则保持较窄，以免把其他共用 Google、Meta 等域名的应用一同分流。若某项服务未命中，可查看 Loon 连接日志，再补充具体域名。
 
