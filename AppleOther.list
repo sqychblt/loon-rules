@@ -1,0 +1,5 @@
+# Other Apple-related domains visible in the user's screenshot.
+# These are separate from the official Siri and Apple Intelligence host list.
+DOMAIN,apps.mzstatic.com
+DOMAIN,gspe1-ssl.ls.apple.com
+DOMAIN,apple-relay.mask.apple-dns.net
