@@ -16,7 +16,7 @@
 
 用户截图中清晰可见的 9 条 Apple 相关域名，已按用途拆分：AppleServices.list 收录 Apple 官方列为 Siri、搜索、Apple Intelligence 请求的 6 条；AppleOther.list 收录 3 条其他域名，包括 App Store 静态资源、地图服务和 Apple Relay 相关主机。截图最上方的 Claude 3 条规则及下方的 DIRECT IP 规则均未收入。
 
-`cp4.cloudflare.com`、`apple-relay.cloudflare.com` 和 `apple-relay.fastly-edge.com` 虽不是 apple.com 域名，但 Apple 官方列为 Private Cloud Compute 主机。截图里的 `smoot.apple.com` 按原样保留为精确 DOMAIN；Apple 官方列的是 `*.smoot.apple.com`，如连接日志显示其子域名未命中，可改成 `DOMAIN-SUFFIX,smoot.apple.com`。
+`cp4.cloudflare.com`、`apple-relay.cloudflare.com` 和 `apple-relay.fastly-edge.com` 虽不是 apple.com 域名，但 Apple 官方列为 Private Cloud Compute 主机。`smoot.apple.com` 已按 Apple 官方的 `*.smoot.apple.com` 范围改为 `DOMAIN-SUFFIX,smoot.apple.com`，可匹配根域名及其子域名。
 
 ## 在 Loon 中使用
 
