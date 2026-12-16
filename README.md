@@ -19,11 +19,11 @@ Google.list 是覆盖搜索、Gmail、Drive、Photos 等常用服务的简明列
 
 X.list 中的 `DOMAIN-SUFFIX,twimg.com` 已覆盖 `pbs.twimg.com`（图片）和 `video.twimg.com`（视频）；另补充了 `pscp.tv`、`periscope.tv`、`twvid.com` 等相关域名。若帖子文字正常但图片或视频不显示，先在 Loon 连接日志搜索 `pbs.twimg.com` 与 `video.twimg.com`：若命中 DIRECT 或 REJECT，检查规则优先级和其他插件；若已命中 X 节点，则检查该节点连接、DNS 和应用内媒体设置。规则不能保证所有媒体问题都由域名分流解决。
 
-## 苹果规则核对
+## Apple 服务
 
-用户截图中清晰可见的 9 条 Apple 相关域名，已按用途拆分：AppleServices.list 收录 Apple 官方列为 Siri、搜索、Apple Intelligence 请求的 6 条；AppleOther.list 收录 3 条其他域名，包括 App Store 静态资源、地图服务和 Apple Relay 相关主机。截图最上方的 Claude 3 条规则及下方的 DIRECT IP 规则均未收入。
+AppleServices.list 用于 Siri、搜索和 Apple Intelligence 相关请求。AppleOther.list 用于 App Store 静态资源、地图服务和 Apple Relay 相关域名，可按需单独订阅。
 
-`cp4.cloudflare.com`、`apple-relay.cloudflare.com` 和 `apple-relay.fastly-edge.com` 虽不是 apple.com 域名，但 Apple 官方列为 Private Cloud Compute 主机。`smoot.apple.com` 已按 Apple 官方的 `*.smoot.apple.com` 范围改为 `DOMAIN-SUFFIX,smoot.apple.com`，可匹配根域名及其子域名。
+`cp4.cloudflare.com`、`apple-relay.cloudflare.com` 和 `apple-relay.fastly-edge.com` 是 Apple 官方列出的 Private Cloud Compute 主机。`DOMAIN-SUFFIX,smoot.apple.com` 可匹配该域名及其子域名。
 
 ## 在 Loon 中使用
 
