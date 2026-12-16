@@ -1,6 +1,6 @@
 # Loon 分流规则
 
-本仓库提供五份独立的 Loon 远程规则。规则只匹配流量；节点和策略组由你在 Loon 中选择。
+本仓库提供六份独立的 Loon 远程规则。规则只匹配流量；节点和策略组由你在 Loon 中选择。
 
 | 服务 | 订阅地址 |
 | --- | --- |
@@ -9,6 +9,7 @@
 | X | https://raw.githubusercontent.com/sqychblt/loon-rules/main/X.list |
 | YouTube | https://raw.githubusercontent.com/sqychblt/loon-rules/main/YouTube.list |
 | Instagram | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list |
+| Apple 常用服务 | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list |
 
 ## 在 Loon 中使用
 
@@ -23,7 +24,10 @@ https://raw.githubusercontent.com/sqychblt/loon-rules/main/Gemini.list, policy=G
 https://raw.githubusercontent.com/sqychblt/loon-rules/main/X.list, policy=X, tag=X, enabled=true
 https://raw.githubusercontent.com/sqychblt/loon-rules/main/YouTube.list, policy=YouTube, tag=YouTube, enabled=true
 https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list, policy=Instagram, tag=Instagram, enabled=true
+https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list, policy=Apple, tag=AppleServices, enabled=true
 ```
+
+AppleServices.list 覆盖 App Store、Apple Music、Apple TV 和常用 iCloud 域名。它没有收录全部 Apple 系统域名、推送、系统更新、支付或 17.0.0.0/8，因此不能保证所有 Apple 请求都使用所选节点。
 
 这些链接是规则订阅，不是节点订阅。规则保持较窄，以免把其他共用 Google、Meta 等域名的应用一同分流。若某项服务未命中，可查看 Loon 连接日志，再补充具体域名。
 
