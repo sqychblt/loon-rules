@@ -3,7 +3,7 @@
 # The remote-rule policy is selected separately in Loon.
 DOMAIN,guzzoni.apple.com
 DOMAIN,cp4.cloudflare.com
-DOMAIN,smoot.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.apple.com
