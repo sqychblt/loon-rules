@@ -44,3 +44,9 @@ https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list, p
 这些是分流规则，不是节点订阅。分流不能改变 Apple 账户地区、设备购买地区、系统版本或功能资格，也不能保证 Siri AI 在中国可用。不要对 Apple 请求启用 HTTPS 解密。
 
 参考：[Apple 网络服务要求](https://support.apple.com/en-us/101555)；[blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Loon)。
+
+## 小度开屏插件（测试版）
+
+订阅：https://raw.githubusercontent.com/sqychblt/loon-rules/main/XiaoduAd.plugin
+
+在 Loon「插件」中添加，启用 MitM、信任 CA 并开启 MitM over HTTP/2。仅处理小度开屏配置接口，清空开屏列表并设置跳过，不封锁设备控制网关。基于小度 6.1.1 样本，已通过样本回放检查，手机实际效果待验证。已有缓存可能仍显示广告；从后台退出后重开测试。异常时停用本插件。不需要持续开启抓包。
