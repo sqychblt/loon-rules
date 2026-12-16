@@ -6,11 +6,14 @@
 | --- | --- |
 | GPT / OpenAI | https://raw.githubusercontent.com/sqychblt/loon-rules/main/OpenAI.list |
 | Gemini | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Gemini.list |
+| Google 常用服务 | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Google.list |
 | X | https://raw.githubusercontent.com/sqychblt/loon-rules/main/X.list |
 | YouTube | https://raw.githubusercontent.com/sqychblt/loon-rules/main/YouTube.list |
 | Instagram | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list |
 | Siri / Apple Intelligence | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list |
 | Apple 其他域名（可选） | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleOther.list |
+
+Google.list 是覆盖搜索、Gmail、Drive、Photos 等常用服务的简明列表，包含 `google.com` 与 `googleapis.com`，因此会与 Gemini 等规则重叠。若给 Google、Gemini、YouTube 分配不同节点，应让 Gemini 和 YouTube 规则先于 Google 规则匹配，并用 Loon 连接日志核对实际出口。Google 账户登录等共用域名仍可能使用 Google 规则所选节点。
 
 ## 苹果规则核对
 
