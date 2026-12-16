@@ -10,6 +10,7 @@
 | X | https://raw.githubusercontent.com/sqychblt/loon-rules/main/X.list |
 | YouTube | https://raw.githubusercontent.com/sqychblt/loon-rules/main/YouTube.list |
 | Instagram | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list |
+| 维基百科 | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Wikipedia.list |
 | Telegram | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Telegram.list |
 | Siri / Apple Intelligence | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list |
 | Apple 其他域名（可选） | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleOther.list |
