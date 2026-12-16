@@ -10,10 +10,15 @@
 | X | https://raw.githubusercontent.com/sqychblt/loon-rules/main/X.list |
 | YouTube | https://raw.githubusercontent.com/sqychblt/loon-rules/main/YouTube.list |
 | Instagram | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list |
+| Telegram | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Telegram.list |
 | Siri / Apple Intelligence | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list |
 | Apple 其他域名（可选） | https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleOther.list |
 
 Google.list 是覆盖搜索、Gmail、Drive、Photos 等常用服务的简明列表，包含 `google.com` 与 `googleapis.com`，因此会与 Gemini 等规则重叠。若给 Google、Gemini、YouTube 分配不同节点，应让 Gemini 和 YouTube 规则先于 Google 规则匹配，并用 Loon 连接日志核对实际出口。Google 账户登录等共用域名仍可能使用 Google 规则所选节点。
+
+## Telegram
+
+Telegram.list 包含常用域名及 IPv4/IPv6 地址段，因为 Telegram 客户端可能直接连接服务器 IP。添加到 Loon 远程规则后，选择所需节点或策略组；若已有 Telegram 本地或其他远程规则，注意避免重复及优先级冲突。IP 地址段可能随服务调整，请通过连接日志检查未命中的连接。
 
 ## X 图片和视频
 
