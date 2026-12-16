@@ -1,11 +1,9 @@
-# Apple-related domain rules transcribed from the user's Loon local-rule screenshot.
+# Siri and Apple Intelligence domains from the user's screenshot.
+# Reference: https://support.apple.com/en-us/101555
 # The remote-rule policy is selected separately in Loon.
 DOMAIN,guzzoni.apple.com
 DOMAIN,cp4.cloudflare.com
 DOMAIN,smoot.apple.com
-DOMAIN,apps.mzstatic.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,apple-relay.mask.apple-dns.net
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.apple.com
