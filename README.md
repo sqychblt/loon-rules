@@ -27,7 +27,7 @@ https://raw.githubusercontent.com/sqychblt/loon-rules/main/Instagram.list, polic
 https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list, policy=Apple, tag=AppleServices, enabled=true
 ```
 
-AppleServices.list 按用户提供的 Loon 本地规则截图，收录 9 条 Apple 相关的 DOMAIN 规则。截图中 Claude 的 3 条规则和 28.0.0.1/8、198.18.0.1/16 两条 DIRECT IP 规则未收入。订阅后自行选择策略组，并停用重复的本地规则，避免两份规则命中不同节点。该列表混合 Siri、Apple Intelligence、App Store 静态资源、地图和 Apple Relay 流量，不能保证 Siri AI 在中国可用；分流也不能改变 Apple 账户地区、设备购买地区、系统版本或功能资格。不要对 Apple 请求启用 HTTPS 解密。
+AppleServices.list 按用户提供的 Loon 本地规则截图，收录 9 条 Apple 相关的 DOMAIN 规则。截图中 Claude 的 3 条规则及可辨认的 DIRECT IP 规则未收入。订阅后自行选择策略组，并停用重复的本地规则，避免两份规则命中不同节点。该列表混合 Siri、Apple Intelligence、App Store 静态资源、地图和 Apple Relay 流量，不能保证 Siri AI 在中国可用；分流也不能改变 Apple 账户地区、设备购买地区、系统版本或功能资格。不要对 Apple 请求启用 HTTPS 解密。
 
 可选完善：Apple 官方把搜索域名写作 *.smoot.apple.com；若 Loon 日志显示命中其子域名，可将精确规则改为 DOMAIN-SUFFIX,smoot.apple.com。Apple 官方还列出其他服务域名；请根据日志逐项补充，不宜直接加入所有 Apple 域名或 17.0.0.0/8。
 
