@@ -15,6 +15,10 @@
 
 Google.list 是覆盖搜索、Gmail、Drive、Photos 等常用服务的简明列表，包含 `google.com` 与 `googleapis.com`，因此会与 Gemini 等规则重叠。若给 Google、Gemini、YouTube 分配不同节点，应让 Gemini 和 YouTube 规则先于 Google 规则匹配，并用 Loon 连接日志核对实际出口。Google 账户登录等共用域名仍可能使用 Google 规则所选节点。
 
+## X 图片和视频
+
+X.list 中的 `DOMAIN-SUFFIX,twimg.com` 已覆盖 `pbs.twimg.com`（图片）和 `video.twimg.com`（视频）；另补充了 `pscp.tv`、`periscope.tv`、`twvid.com` 等相关域名。若帖子文字正常但图片或视频不显示，先在 Loon 连接日志搜索 `pbs.twimg.com` 与 `video.twimg.com`：若命中 DIRECT 或 REJECT，检查规则优先级和其他插件；若已命中 X 节点，则检查该节点连接、DNS 和应用内媒体设置。规则不能保证所有媒体问题都由域名分流解决。
+
 ## 苹果规则核对
 
 用户截图中清晰可见的 9 条 Apple 相关域名，已按用途拆分：AppleServices.list 收录 Apple 官方列为 Siri、搜索、Apple Intelligence 请求的 6 条；AppleOther.list 收录 3 条其他域名，包括 App Store 静态资源、地图服务和 Apple Relay 相关主机。截图最上方的 Claude 3 条规则及下方的 DIRECT IP 规则均未收入。
