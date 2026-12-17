@@ -50,3 +50,9 @@ https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list, p
 订阅：https://raw.githubusercontent.com/sqychblt/loon-rules/main/XiaoduAd.plugin
 
 在 Loon「插件」中添加，启用 MitM、信任 CA 并开启 MitM over HTTP/2。仅处理小度开屏配置接口，清空开屏列表并设置跳过，不封锁设备控制网关。基于小度 6.1.1 样本，已通过样本回放检查，手机实际效果待验证。已有缓存可能仍显示广告；从后台退出后重开测试。异常时停用本插件。不需要持续开启抓包。
+
+## 中华万年历摇一摇广告补丁（测试版）
+
+订阅：https://raw.githubusercontent.com/sqychblt/loon-rules/main/CalendarAdPatch.plugin
+
+与原去广告插件搭配，拦截 wlad-ssp.weliads.com/ssp/ad/list 下发接口，返回空JSON对象。HTTPS需MitM及受信任证书。该广告接口可能也被其他App使用。基于包含摇一摇创意的样本定位，已检查URL匹配范围；手机首次启动效果待验证，缓存或其他广告来源可能仍需补充。抓包无需常开。
