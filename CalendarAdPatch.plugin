@@ -1,6 +1,6 @@
 #!name=中华万年历摇一摇广告补丁
 #!desc=拦截样本确认的第三方广告下发接口；与原去广告插件搭配。测试版，待首次启动验证。该接口也可能被其他App使用。
-#!icon=https://cdn.jsdelivr.net/gh/deezertidal/private@main/icons/agenda.png?v=2
+#!icon=https://raw.githubusercontent.com/sqychblt/loon-rules/main/icons/CalendarPatch.png
 
 [Rewrite]
 request if ${url} ~= /^https?:\/\/wlad-ssp\.weliads\.com\/ssp\/ad\/list(?:\?|$)/ then reject_dict(200)
