@@ -1,6 +1,7 @@
 #!name=小度开屏去广告（测试版）
 #!desc=清空小度开屏列表，针对摇一摇广告配置；基于6.1.1样本，待手机验证。需MitM及HTTP/2解密。
 #!author=sqychblt
+#!icon=https://raw.githubusercontent.com/deezertidal/private/main/icons/Baidu.png
 
 [Script]
 http-response ^https:\/\/xiaodu\.baidu\.com\/xiaoduapp\/v1\/index\/index\/flashScreen(?:\?|$) script-path=https://raw.githubusercontent.com/sqychblt/loon-rules/main/scripts/XiaoduAd.js, requires-body=true, timeout=10, tag=小度开屏过滤
