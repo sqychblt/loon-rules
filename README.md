@@ -5,6 +5,7 @@
 | 服务 | 订阅地址 |
 | --- | --- |
 | GPT / OpenAI | https://raw.githubusercontent.com/sqychblt/loon-rules/main/OpenAI.list |
+| Muse | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Muse.list |
 | Gemini | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Gemini.list |
 | Google 常用服务 | https://raw.githubusercontent.com/sqychblt/loon-rules/main/Google.list |
 | X | https://raw.githubusercontent.com/sqychblt/loon-rules/main/X.list |
