@@ -63,3 +63,9 @@ https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list, p
 ## 问题反馈与更新记录
 
 遇到域名遗漏、匹配异常或订阅无法更新，可在 [GitHub Issues](https://github.com/sqychblt/loon-rules/issues) 反馈。请附规则集名称、问题域名、复现步骤和脱敏后的 Loon 连接日志。规则变更可查看 [GitHub 提交记录](https://github.com/sqychblt/loon-rules/commits/main/)。
+
+## 许可证与来源
+
+仓库维护者拥有授权权利的原创内容采用 [MIT 许可证](LICENSE)。复制、修改或再分发这些内容时，请保留版权和许可声明。
+
+第三方规则、脚本、图标，以及来源尚未确认的内容，不在本仓库的 MIT 授权范围内。Apple 服务规则参考 [Apple 网络服务要求](https://support.apple.com/en-us/101555)；分流规则参考 [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script/tree/master/rule/Loon)；小度插件通过链接引用 [deezertidal/private 的图标](https://github.com/deezertidal/private/blob/main/icons/Baidu.png)。如需重新分发第三方内容，请先核对对应素材的来源和许可。
