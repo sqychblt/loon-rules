@@ -1,5 +1,7 @@
 # Loon 分流规则
 
+`loon-rules` 是面向 Loon 用户公开维护的分流规则订阅库。项目最初用于整理个人配置，现开放给其他 Loon 用户按需订阅。
+
 远程规则只负责匹配流量；节点和策略组由你在 Loon 中选择。Apple 规则已按用途拆开，避免为 Siri AI 切换节点时连带分流其他服务。
 
 | 服务 | 订阅地址 |
@@ -57,3 +59,7 @@ https://raw.githubusercontent.com/sqychblt/loon-rules/main/AppleServices.list, p
 订阅：https://raw.githubusercontent.com/sqychblt/loon-rules/main/CalendarAdPatch.plugin
 
 与原去广告插件搭配，拦截 wlad-ssp.weliads.com/ssp/ad/list 下发接口，返回空JSON对象。HTTPS需MitM及受信任证书。该广告接口可能也被其他App使用。基于包含摇一摇创意的样本定位，已检查URL匹配范围；手机首次启动效果待验证，缓存或其他广告来源可能仍需补充。抓包无需常开。
+
+## 问题反馈与更新记录
+
+遇到域名遗漏、匹配异常或订阅无法更新，可在 [GitHub Issues](https://github.com/sqychblt/loon-rules/issues) 反馈。请附规则集名称、问题域名、复现步骤和脱敏后的 Loon 连接日志。规则变更可查看 [GitHub 提交记录](https://github.com/sqychblt/loon-rules/commits/main/)。
